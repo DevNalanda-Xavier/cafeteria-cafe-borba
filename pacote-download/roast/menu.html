@@ -1,0 +1,467 @@
+<script>document.documentElement.classList.add('js')</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café Borba</title>
+<meta name="description" content="The full Roast café menu — espresso, filter brews, pastries and all-day plates — plus our single-origin bean shop with whole-bean and ground coffee delivered fresh.">
+<meta name="theme-color" content="#221510">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..560&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23221510'/%3E%3Cpath d='M11 8c-2 3-2 6 0 9M16 8c-2 3-2 6 0 9M21 8c-2 3-2 6 0 9' stroke='%23c9a27a' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M8 20h16a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4z' fill='%236f7f57'/%3E%3C/svg%3E">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===================== Top bar ===================== -->
+<div class="topbar d-none d-lg-block">
+  <div class="container d-flex justify-content-between align-items-center py-2">
+    <div class="d-flex align-items-center gap-3">
+      <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" style="vertical-align:-2px"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg> Camaçari-BA</span>
+      <span class="sep">|</span>
+      <span>Aberto hoje · 7:00 – 18:00</span>
+    </div>
+    <div class="d-flex align-items-center gap-3">
+      <span>Delivery grátis a partir de R$ 50,00</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== Navbar ===================== -->
+<header>
+<nav class="navbar navbar-expand-lg site-nav sticky-top py-2" aria-label="Primary">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 4c-1.6 2.4-1.6 5.6 0 8M12 4c-1.6 2.4-1.6 5.6 0 8M16 4c-1.6 2.4-1.6 5.6 0 8"/><path d="M5 15h14a5 5 0 0 1-5 5h-4a5 5 0 0 1-5-5z" fill="currentColor" stroke="none"/></svg>
+      </span>
+      Café Borba
+    </a>
+
+    <div class="d-flex align-items-center gap-2 order-lg-2">
+      <button class="bag-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartCanvas" aria-controls="cartCanvas" aria-label="Open shopping bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="bag-count" data-bag-count aria-live="polite">0</span>
+        <span class="visually-hidden">itens no carrinho</span>
+      </button>
+      <a href="#shop" class="btn btn-espresso d-none d-sm-inline-flex">Compre nossos cafés</a>
+      <button class="navbar-toggler ms-1" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+
+    <div class="collapse navbar-collapse order-lg-1" id="navMenu">
+      <ul class="navbar-nav mx-lg-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html#story">Nossa história</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cafe-menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#shop">Compre aqui</a></li>
+      </ul>
+      <div class="nav-cta d-lg-none">
+        <a href="#shop" class="btn btn-espresso">Shop beans</a>
+        <a href="index.html#locations" class="btn btn-ghost">Visit us</a>
+      </div>
+    </div>
+  </div>
+</nav>
+</header>
+
+<main id="main">
+
+<!-- ===================== Page hero ===================== -->
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="container">
+    
+    <span class="eyebrow" style="color:var(--crema)">Prove nossos cafés</span>
+    <h1 id="page-title">Café de Piatã</h1>
+    <p>cafés de origem única que torramos para você levar para casa.</p>
+  </div>
+</section>
+
+<!-- ===================== Café menu (tabs) ===================== -->
+<section class="section" id="cafe-menu" aria-labelledby="cafe-menu-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">Cardápio</span>
+      <h2 class="section-title" id="cafe-menu-title">Cafés</h2>
+    </div>
+
+   
+<ul class="nav menu-tabs" id="menuTabs" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button
+      class="nav-link active"
+      id="tab-espresso"
+      data-bs-toggle="tab"
+      data-bs-target="#pane-espresso"
+      type="button"
+      role="tab"
+      aria-controls="pane-espresso"
+      aria-selected="true">
+      Em grãos
+    </button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button
+      class="nav-link"
+      id="tab-brews"
+      data-bs-toggle="tab"
+      data-bs-target="#pane-brews"
+      type="button"
+      role="tab"
+      aria-controls="pane-brews"
+      aria-selected="false">
+      Em pó
+    </button>
+  </li>
+</ul>
+
+
+    <div class="tab-content">
+      <!-- Espresso pane -->
+       
+ <div class="tab-pane fade show active"
+       id="pane-espresso"
+       role="tabpanel"
+       aria-labelledby="tab-espresso">
+
+    <div class="col-12 d-flex justify-content-center">
+      <div class="menu-item-wrap bean-menu">
+
+  
+    <div class="bean-header">
+      <span class="mi-name">Nossos grãos</span>
+      <span>250g</span>
+      <span>500g</span>
+      <span>1kg</span>
+    </div>
+
+    <div class="menu-item bean-item">
+      <span class="mi-name">Torra leve</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+    </div>
+
+    <div class="menu-item bean-item">
+      <span class="mi-name">Torra média<span class="mi-tag">Recomendado</span></span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+    </div>
+
+    <div class="menu-item bean-item">
+      <span class="mi-name">Torra forte</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+    </div>
+
+    <div class="menu-item bean-item">
+      <span class="mi-name">Torra extraforte</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+    </div>
+
+  </div>
+
+  
+  </div>
+
+</div>
+
+<div></div>
+      
+<!-- Em pó pane -->
+<div class="tab-pane fade"
+     id="pane-brews"
+     role="tabpanel"
+     aria-labelledby="pane-brews">
+
+  <div class="col-12 d-flex justify-content-center">
+    <div class="menu-item-wrap bean-menu">
+
+      <div class="bean-header">
+        <span class="mi-name">Nossos cafés em pó</span>
+        <span>250g</span>
+        <span>500g</span>
+        <span>1kg</span>
+      </div>
+
+      <div class="menu-item bean-item">
+      <span class="mi-name">Torra leve</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+    </div>
+
+    <div class="menu-item bean-item">
+      <span class="mi-name">Torra média<span class="mi-tag">Recomendado</span></span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+    </div>
+
+    <div class="menu-item bean-item">
+      <span class="mi-name">Torra forte</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+    </div>
+
+    <div class="menu-item bean-item">
+      <span class="mi-name">Torra extraforte</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+      <span class="mi-price">R$ 0,00</span>
+    </div>
+    </div>
+  </div>
+
+</div>
+
+  
+     
+</section>
+
+<!-- ===================== Bean shop ===================== -->
+<section class="section menu-band" id="shop" aria-labelledby="shop-title">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4 reveal">
+      <div class="section-head">
+        <span class="eyebrow">Compre aqui</span>
+        <h2 class="section-title" id="shop-title">Adicione ao carrinho</h2>
+        <p class="lead-txt">Torrado sob demanda e enviado em até 48 horas. Cada pacote contém 250g, 500g ou 1kg. Escolha entre grãos inteiros ou moído no momento da finalização da compra.</p>
+      </div>
+    </div>
+
+    <div class="shop-filters mb-5 reveal" role="group" aria-label="Filter beans by roast level">
+      <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">Todas as torras</button>
+      <button class="filter-chip" type="button" data-filter="light" aria-pressed="false">Leve</button>
+      <button class="filter-chip" type="button" data-filter="medium" aria-pressed="false">Média</button>
+      <button class="filter-chip" type="button" data-filter="dark" aria-pressed="false">Forte</button>
+      <button class="filter-chip" type="button" data-filter="decaf" aria-pressed="false">Extraforte</button>
+    </div>
+
+    <div class="row g-4">
+      <!-- Ethiopia -->
+      <div class="col-sm-6 col-lg-4" data-filter-col>
+        <article class="bean-card" data-roast="light">
+          <div class="bean-thumb">
+            <img src="img/bean-ethiopia.jpg" alt="Kraft bag of Ethiopia Yirgacheffe single-origin coffee beans" width="420" height="420" loading="lazy">
+            <span class="pill">Recomendado</span>
+          </div>
+          <div class="bean-body">
+            <div class="bean-origin">Em pó</div>
+            <h3 class="bean-name">Torra Leve</h3>
+            <div class="roast-meter mb-3" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+            <div class="bean-meta"><div class="bean-price">R$ 19,00 <small>/ 250g</small></div></div>
+            <button class="add-bag" type="button" data-add-bag data-id="ethiopia" data-name="Ethiopia Yirgacheffe" data-price="19" data-img="img/bean-ethiopia.jpg" data-meta="250g" data-label="Add to bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar à sacola</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Kenya -->
+      <div class="col-sm-6 col-lg-4" data-filter-col>
+        <article class="bean-card" data-roast="light">
+          <div class="bean-thumb">
+            <img src="img/bean-kenya.jpg" alt="Kraft bag of Kenya Nyeri single-origin coffee beans" width="420" height="420" loading="lazy">
+          </div>
+          <div class="bean-body">
+            <div class="bean-origin">Em grão</div>
+            <h3 class="bean-name">Torra Leve</h3>
+            <div class="roast-meter mb-3" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+            <div class="bean-meta"><div class="bean-price">R$ 21,00 <small>/ 250g</small></div></div>
+            <button class="add-bag" type="button" data-add-bag data-id="kenya" data-name="Kenya Nyeri AA" data-price="21" data-img="img/bean-kenya.jpg" data-meta="250g" data-label="Add to bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar à sacola</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Colombia -->
+      <div class="col-sm-6 col-lg-4" data-filter-col>
+        <article class="bean-card" data-roast="medium">
+          <div class="bean-thumb">
+            <img src="img/bean-colombia.jpg" alt="Kraft bag of Colombia Huila single-origin coffee beans" width="420" height="420" loading="lazy">
+          </div>
+          <div class="bean-body">
+            <div class="bean-origin">Em pó</div>
+            <h3 class="bean-name">Torra média</h3>
+            <div class="roast-meter mb-3" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            <div class="bean-meta"><div class="bean-price">R$ 17,00 <small>/ 250g</small></div></div>
+            <button class="add-bag" type="button" data-add-bag data-id="colombia" data-name="Colombia Huila" data-price="17" data-img="img/bean-colombia.jpg" data-meta="250g" data-label="Add to bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar à sacola</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Guatemala -->
+      <div class="col-sm-6 col-lg-4" data-filter-col>
+        <article class="bean-card" data-roast="medium">
+          <div class="bean-thumb">
+            <img src="img/bean-guatemala.jpg" alt="Kraft bag of Guatemala Antigua single-origin coffee beans" width="420" height="420" loading="lazy">
+          </div>
+          <div class="bean-body">
+            <div class="bean-origin">Em grão</div>
+            <h3 class="bean-name">Torra média</h3>
+            <div class="roast-meter mb-3" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            <div class="bean-meta"><div class="bean-price">R$ 18,00 <small>/ 250g</small></div></div>
+            <button class="add-bag" type="button" data-add-bag data-id="guatemala" data-name="Guatemala Antigua" data-price="18" data-img="img/bean-guatemala.jpg" data-meta="250g" data-label="Add to bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar à sacola</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Sumatra -->
+      <div class="col-sm-6 col-lg-4" data-filter-col>
+        <article class="bean-card" data-roast="dark">
+          <div class="bean-thumb">
+            <img src="img/bean-sumatra.jpg" alt="Kraft bag of Sumatra Mandheling single-origin coffee beans" width="420" height="420" loading="lazy">
+            <span class="pill pill-crema">Dark &amp; bold</span>
+          </div>
+          <div class="bean-body">
+            <div class="bean-origin">Em pó</div>
+            <h3 class="bean-name">Torra forte</h3>
+            <div class="roast-meter mb-3" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+            <div class="bean-meta"><div class="bean-price">R$ 18,00 <small>/ 250g</small></div></div>
+            <button class="add-bag" type="button" data-add-bag data-id="sumatra" data-name="Sumatra Mandheling" data-price="18" data-img="img/bean-sumatra.jpg" data-meta="250g" data-label="Add to bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar à sacola</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Sumatra 2-->
+      <div class="col-sm-6 col-lg-4" data-filter-col>
+        <article class="bean-card" data-roast="dark">
+          <div class="bean-thumb">
+            <img src="img/bean-sumatra.jpg" alt="Kraft bag of Sumatra Mandheling single-origin coffee beans" width="420" height="420" loading="lazy">
+          </div>
+          <div class="bean-body">
+            <div class="bean-origin">Em grão</div>
+            <h3 class="bean-name">Torra forte</h3>
+            <div class="roast-meter mb-3" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+            <div class="bean-meta"><div class="bean-price">R$ 18,00 <small>/ 250g</small></div></div>
+            <button class="add-bag" type="button" data-add-bag data-id="sumatra" data-name="Sumatra Mandheling" data-price="18" data-img="img/bean-sumatra.jpg" data-meta="250g" data-label="Add to bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar à sacola</button>
+          </div>
+        </article>
+      </div>
+
+
+      
+      <!-- Decaf -->
+      <div class="col-sm-6 col-lg-4" data-filter-col>
+        <article class="bean-card" data-roast="decaf">
+          <div class="bean-thumb">
+            <img src="img/bean-decaf.jpg" alt="Kraft bag of Honduras decaf single-origin coffee beans" width="420" height="420" loading="lazy">
+          </div>
+          <div class="bean-body">
+            <div class="bean-origin">Em pó</div>
+            <h3 class="bean-name">Torra Extraforte</h3>
+            <div class="roast-meter mb-3" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            <div class="bean-meta"><div class="bean-price">R$ 18,00 <small>/ 250g</small></div></div>
+            <button class="add-bag" type="button" data-add-bag data-id="decaf" data-name="Honduras Marcala Decaf" data-price="18" data-img="img/bean-decaf.jpg" data-meta="250g" data-label="Add to bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar à sacola</button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Sumatra 3-->
+      <div class="col-sm-6 col-lg-4" data-filter-col>
+        <article class="bean-card" data-roast="decaf">
+          <div class="bean-thumb">
+            <img src="img/bean-sumatra.jpg" alt="Kraft bag of Sumatra Mandheling single-origin coffee beans" width="420" height="420" loading="lazy">
+          </div>
+          <div class="bean-body">
+            <div class="bean-origin">Em grão</div>
+            <h3 class="bean-name">Torra Extraforte</h3>
+            <div class="roast-meter mb-3" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+            <div class="bean-meta"><div class="bean-price">R$ 18,00 <small>/ 250g</small></div></div>
+            <button class="add-bag" type="button" data-add-bag data-id="sumatra" data-name="Sumatra Mandheling" data-price="18" data-img="img/bean-sumatra.jpg" data-meta="250g" data-label="Add to bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar à sacola</button>
+          </div>
+        </article>
+      </div>
+
+    
+
+    <!-- Subscription nudge -->
+    <div class="row justify-content-center mt-5 reveal">
+      <div class="col-lg-10">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 p-4 p-lg-4" style="background:var(--espresso);border-radius:var(--radius-lg);color:var(--on-dark)">
+          <div>
+            <h3 class="h4 m-0" style="color:var(--cream);font-family:var(--display)">Não consegue decidir? Deixe que a gente envia o que há de melhor.</h3>
+            <p class="m-0 mt-1" style="color:var(--on-dark-soft)">Assine o Clube do café e receba periodicamente, cafés de origem única — a partir de R$ 00,00/mês; cancele quando quiser.</p>
+          </div>
+          <a href="index.html#subscription" class="btn btn-sage btn-lg">Inscreva-se</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ===================== Footer ===================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <span class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 4c-1.6 2.4-1.6 5.6 0 8M12 4c-1.6 2.4-1.6 5.6 0 8M16 4c-1.6 2.4-1.6 5.6 0 8"/><path d="M5 15h14a5 5 0 0 1-5 5h-4a5 5 0 0 1-5-5z" fill="currentColor" stroke="none"/></svg>
+          </span>
+          Café Borba
+        </span>
+        <p style="max-width:34ch">Café especial de agricultura familiar, torrado em Piatã.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Roast on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Roast on Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l.5-3H14V4.5c0-.8.3-1.5 1.6-1.5H17V.2C16.7.1 15.6 0 14.4 0 11.9 0 10 1.5 10 4.3V6H7v3h3v9h4z"/></svg></a>
+          <a href="#" aria-label="Roast on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3l-6.6 7.5L22 21h-5.9l-4.2-5.5L6.9 21H3.8l7-8L2.5 3h6l3.8 5zM16.4 19.2h1.7L7.7 4.7H5.9z"/></svg></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5>Explore</h5>
+        <ul class="footer-list">
+          <li><a href="index.html#story">Nossa história</a></li>
+          <li><a href="#cafe-menu">Cardápio</a></li>
+          <li><a href="#shop">Compre aqui</a></li>
+        </ul>
+      </div>
+     
+      <div class="col-lg-4">
+        <h5>Kiln Street roastery</h5>
+        <ul class="footer-list">
+          <li>Piatã / Chapada Diamantina-BA</li>
+          <li><a href="tel:+15035550148">(71) 9xxxx-xxxx</a></li>
+          <li><a href="mailto:hello@roastcoffee.example">cafeborba@email.com</a></li>
+          <li>Seg-Sexta 7:00–18:00 · Sáb 8:00–17:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+      <span>© 2022 Café Borba Co. Todos os direitos reservados.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== Cart offcanvas ===================== -->
+<div class="offcanvas offcanvas-end offcanvas-cart" tabindex="-1" id="cartCanvas" aria-labelledby="cartCanvasLabel">
+  <div class="offcanvas-header border-bottom" style="border-color:var(--line)!important">
+    <h2 class="h5 m-0" id="cartCanvasLabel" style="font-family:var(--display);color:var(--coffee)">Seu carrinho</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close bag"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div data-bag-lines class="flex-grow-1"></div>
+    <div class="border-top pt-3" style="border-color:var(--line)!important">
+      <div class="cart-total"><span>Total</span><span class="amt" data-bag-total>R$0,00</span></div>
+      <p class="small text-mocha mb-2">Taxas e entregas já calculadas. Entrega grátis a partir de R$ 50,00</p>
+      <button class="btn btn-espresso w-100 btn-lg" data-bag-checkout disabled>Finalizar compra</button>
+      <button class="btn btn-ghost w-100 mt-2" data-bs-dismiss="offcanvas">Continue comprando</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== Toast ===================== -->
+<div class="toast-note" id="roastToast" role="status" aria-live="polite">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+  <div><div class="tn-title">Adicionar</div><div class="tn-sub">ao carrinho</div></div>
+</div>
+
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
